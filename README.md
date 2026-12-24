@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-shopsphere-e-commerce-store
-ShopSphere — E-commerce Store by Rehman Khalilullah
+# ShopSphere — E-commerce Store
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/shopsphere-e-commerce-store/
